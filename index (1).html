@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Libro Animado</title>
+
+<!-- Librería PageFlip -->
+<script src="https://unpkg.com/page-flip/dist/js/page-flip.browser.js"></script>
+
+<style>
+body {
+    background: #d6d1c4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Contenedor */
+#libro {
+    width: 400px;
+    height: 300px;
+}
+
+/* Cada página */
+.pagina {
+    background:linear-gradient(135deg, #f3e6ff, #8440eb); /* morado claro */
+
+    padding: 20px;
+
+    font-family: Georgia;
+
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+
+    border-radius: 10px;
+
+    color: #3d2b5c;
+}
+
+
+
+</style>
+</head>
+
+<body>
+
+<div id="libro">
+    <div class="pagina">
+        <h2>Nuestra historia </h2>
+        <p>para la niña mas bonita del mundo</p>
+        <img src="foto1.jpeg" width="350px" height="300" alt="">
+    </di>
+
+    <div class="pagina">
+        <h2>Página 1</h2>
+        <p>holaa mi amorrr...</p>
+        <p>el dia de hoy queria hacerte un detalle</p>
+        <img src="foto2.png" width="380" height="280" alt="">
+    </div>
+
+    <div class="pagina">
+        <h2>Página 2</h2>
+        <p>Mi amor desde que llegaste a mi vida eres una parte fundamental en mi dia a dia  </p>
+        <img src="foto3.jpeg" width="380" height="280" alt="">
+    </div>
+
+<div class="pagina">
+        <h2>Página 3</h2>
+        <p>no sabes lo feliz que me haces mi amor cuando hablo contigo siento que 
+            soy un niño de nuevo </p>
+        <img src="foto4.jpeg" width="380" height="280" alt="">
+    </div>
+
+    <div class="pagina">
+        <h2>Página 4</h2>
+        <p>mi amor me da mucho miedo perderte o me da mucho miedo hacerte daño por de verdad te amo demasiado</p>
+        s<img src="foto5.jpeg" width="380" height="280" alt="">
+    </div>
+
+<div class="pagina">
+        <h2>Página 5</h2>
+        <p>Me siento afortunado de tenerte a mi lado y ojala tenerte siempre</p>
+        <img src="foto6.jpeg" width="380" height="280" alt="">
+    </div>
+
+<div class="pagina">
+        <h2>Página 6</h2>
+        <p>Amor la primera vez que te vi senti cosas en mi panza y el primer beso fue lo mejor de mi vida</p>
+        <img src="foto7.jpeg" width="380" height="280" alt="">
+    </div>
+
+
+    <div class="pagina">
+        <h2>Final por hoy mi princesa </h2>
+        <p>Desde que llegaste a mi vida me siento muy afortunado de tener tu ojos hermosos.</p>
+        <img src="foto8.png" width="380" height="280" alt="">
+    </div>
+</div>
+
+<script>
+const pageFlip = new St.PageFlip(
+    document.getElementById("libro"),
+    {
+        width: 400,
+        height: 300,
+        size: "stretch",
+        minWidth: 300,
+        maxWidth: 600,
+        minHeight: 400,
+        maxHeight: 800,
+        showCover: true
+    }
+);
+
+pageFlip.loadFromHTML(document.querySelectorAll(".pagina"));
+</script>
+
+</body>
+</html>
